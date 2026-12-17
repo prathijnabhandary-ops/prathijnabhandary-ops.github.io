@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Prathijna Bhandary, MCA student and aspiring software developer.">
+  <title>Prathijna Bhandary | Portfolio</title>
+  <style>
+    :root { --bg:#0b1220; --panel:#121d31; --text:#edf3ff; --muted:#b4c1d6; --accent:#83b7ff; --line:#263650; }
+    * { box-sizing:border-box; scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    header { position:sticky; top:0; z-index:5; background:rgba(11,18,32,.95); border-bottom:1px solid var(--line); }
+    nav { max-width:1050px; margin:auto; padding:15px 22px; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+    .brand { font-weight:700; color:var(--text); }
+    nav .links { display:flex; gap:17px; flex-wrap:wrap; font-size:.93rem; }
+    main { max-width:1050px; margin:auto; padding:0 22px; }
+    section { padding:68px 0; border-bottom:1px solid var(--line); }
+    .hero { min-height:72vh; display:flex; flex-direction:column; justify-content:center; }
+    .eyebrow { color:var(--accent); font-weight:700; letter-spacing:2px; text-transform:uppercase; font-size:.82rem; }
+    h1 { font-size:clamp(2.5rem,7vw,4.8rem); line-height:1.08; margin:12px 0; }
+    h2 { font-size:2rem; margin:0 0 22px; }
+    h3 { margin:0 0 9px; }
+    p { color:var(--muted); max-width:760px; }
+    .buttons { display:flex; gap:12px; flex-wrap:wrap; margin-top:20px; }
+    .btn { display:inline-block; padding:11px 17px; border:1px solid var(--accent); border-radius:8px; font-weight:700; }
+    .btn.primary { background:var(--accent); color:#081323; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; }
+    .card { background:var(--panel); border:1px solid var(--line); padding:20px; border-radius:12px; }
+    .tag { display:inline-block; padding:5px 10px; margin:5px 5px 0 0; border:1px solid var(--line); border-radius:20px; color:var(--muted); font-size:.9rem; }
+    footer { max-width:1050px; margin:auto; padding:25px 22px; color:var(--muted); font-size:.9rem; }
+    @media(max-width:600px) { nav { align-items:flex-start; } nav .links { gap:10px 14px; } section { padding:48px 0; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="brand" href="#home">Prathijna Bhandary</a>
+      <div class="links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="eyebrow">MCA Student · Aspiring Software Developer</div>
+      <h1>Hello, I'm<br>Prathijna Bhandary.</h1>
+      <p>I am a BCA graduate and currently pursuing my Master of Computer Applications (MCA) at St Aloysius (Deemed to be University), Mangaluru. I enjoy building web applications, learning new technologies and solving practical problems through code.</p>
+      <div class="buttons">
+        <a class="btn primary" href="#projects">View My Projects</a>
+        <a class="btn" href="https://github.com/prathijnabhandary-ops" target="_blank" rel="noopener">GitHub Profile</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I completed my Bachelor of Computer Applications (BCA) at St Agnes College (Autonomous), Mangaluru, and I am pursuing MCA at St Aloysius (Deemed to be University). I am a fresher who is eager to learn, collaborate with a team and grow as a software developer.</p>
+      <div class="grid">
+        <div class="card"><h3>Education</h3><p><strong>BCA</strong><br>St Agnes College (Autonomous), Mangaluru</p><p><strong>MCA</strong><br>St Aloysius (Deemed to be University), Mangaluru · 2025–2027</p></div>
+        <div class="card"><h3>Strengths</h3><p>Teamwork, adaptability, willingness to learn, and a positive approach to problem-solving.</p></div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div>
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+        <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">PHP</span>
+        <span class="tag">Web Development</span><span class="tag">API Integration</span>
+        <span class="tag">Generative AI Fundamentals</span>
+      </div>
+      <p>My current focus is strengthening my programming fundamentals and developing practical web applications.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>E-Learning Website</h3>
+          <p>A learning platform concept designed to help users access educational content through a website.</p>
+          <span class="tag">Web Development</span>
+        </article>
+        <article class="card">
+          <h3>Smart Expense Splitter</h3>
+          <p>An application concept for sharing group expenses, tracking payments and viewing balances.</p>
+          <span class="tag">Android Studio</span><span class="tag">SQLite</span>
+        </article>
+        <article class="card">
+          <h3>Skill Exchange Platform</h3>
+          <p>A platform concept where users can connect and exchange skills while learning from one another.</p>
+          <span class="tag">Web Development</span>
+        </article>
+      </div>
+      <p><em>Update each project description and add its GitHub repository link when the project code is available online.</em></p>
+    </section>
+
+    <section id="experience">
+      <h2>Internship Experience</h2>
+      <div class="card">
+        <h3>Web Development & Full-Stack Development Internships</h3>
+        <p>Learning through internship tasks and practical exercises involving web development, application features and software project workflows.</p>
+        <p><em>Add each company name, dates and the tasks you personally completed before publishing this section.</em></p>
+      </div>
+    </section>
+
+    <section id="certificates">
+      <h2>Certificates</h2>
+      <div class="card">
+        <p>Responsive Web Design · freeCodeCamp</p>
+        <p>JavaScript Programming · Udemy</p>
+        <p>Generative AI / AI for All · Infosys Springboard</p>
+        <p>Basics of Python · Infosys Springboard</p>
+        <p>Introduction to Cyber Security · SWAYAM</p>
+        <p><em>Add certificate links or images if you want visitors to verify them.</em></p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>I am interested in software development and web development internship opportunities. Feel free to connect with me.</p>
+      <div class="buttons">
+        <a class="btn" href="https://www.linkedin.com/in/prathijna-bhandary-83727428b/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/prathijnabhandary-ops" target="_blank" rel="noopener">GitHub</a>
+        <!-- Replace the email below with your own email address. -->
+        <a class="btn" href="mailto:YOUR_EMAIL@example.com">Email Me</a>
+      </div>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Prathijna Bhandary · Built with HTML and CSS</footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
